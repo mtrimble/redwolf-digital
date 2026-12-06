@@ -335,7 +335,6 @@ ${post.body_html}
     </div>
     <div class="footer__bottom">
       <span>&copy; ${new Date().getFullYear()} RedWolf Digital. All rights reserved.</span>
-      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Created with Perplexity Computer</a>
     </div>
   </div>
 </footer>
