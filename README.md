@@ -265,4 +265,3 @@ Fonts are imported from Google Fonts in each page's `<head>`. To change:
 
 For questions about this website build, contact the development team.
 
-Built with ❤️ by [Perplexity Computer](https://www.perplexity.ai/computer).
